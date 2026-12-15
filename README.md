@@ -137,7 +137,7 @@ To try the image locally:
 
 ```bash
 docker build -t coffee-cost .
-docker run -p 8080:80 -e DATASET=olma coffee-cost
+docker run -p 8080:8080 -e DATASET=olma coffee-cost
 ```
 
 The cluster manifests live in `EPFL-ENAC/enack8s-app-config`, under
